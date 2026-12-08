@@ -1,0 +1,110 @@
+{
+    "document_type": "TAX_INVOICE",
+    "supplier_name": "RUCHI SPORTS",
+    "supplier_gstin": "27AAEPJ2810P1ZL",
+    "invoice_no": "303/25-26",
+    "invoice_date": "30/07/2025",
+    "invoice_total": 10819.0,
+    "tax_amount": 1159.15,
+    "extra_charges": 0,
+    "items": [
+        {
+            "name": "MINI BUSINESS COIN",
+            "hsn": "950691",
+            "qty": 10,
+            "unit": "PCS",
+            "rate": 61.5,
+            "amount": 615.0
+        },
+        {
+            "name": "JR.BUSINESS COIN",
+            "hsn": "950691",
+            "qty": 10,
+            "unit": "PCS",
+            "rate": 87.74,
+            "amount": 877.4
+        },
+        {
+            "name": "SR.BUSINESS COIN",
+            "hsn": "9604",
+            "qty": 10,
+            "unit": "PCS",
+            "rate": 113.16,
+            "amount": 1131.6
+        },
+        {
+            "name": "MINI CHESS & LUDO",
+            "hsn": "950691",
+            "qty": 20,
+            "unit": "PCS",
+            "rate": 51.66,
+            "amount": 1033.2
+        },
+        {
+            "name": "JR.CHESS N LUDO",
+            "hsn": "950691",
+            "qty": 10,
+            "unit": "PCS",
+            "rate": 80.36,
+            "amount": 803.6
+        },
+        {
+            "name": "SR.CHESS N LUDO",
+            "hsn": "950691",
+            "qty": 10,
+            "unit": "PCS",
+            "rate": 102.5,
+            "amount": 1025.0
+        },
+        {
+            "name": "JR.LUDO",
+            "hsn": "950691",
+            "qty": 12,
+            "unit": "PCS",
+            "rate": 69.7,
+            "amount": 836.4
+        },
+        {
+            "name": "SR.LUDO",
+            "hsn": "950691",
+            "qty": 10,
+            "unit": "PCS",
+            "rate": 86.1,
+            "amount": 861.0
+        },
+        {
+            "name": "DX.CHESS",
+            "hsn": "950691",
+            "qty": 10,
+            "unit": "PCS",
+            "rate": 75.44,
+            "amount": 754.4
+        },
+        {
+            "name": "CHESS 3 IN 1",
+            "hsn": "950691",
+            "qty": 20,
+            "unit": "PCS",
+            "rate": 57.4,
+            "amount": 1148.0
+        },
+        {
+            "name": "BUSINESS 3 IN 1",
+            "hsn": "950691",
+            "qty": 10,
+            "unit": "PCS",
+            "rate": 57.4,
+            "amount": 574.0
+        }
+    ],
+    "source_pdf": "SalesBill_303_25-26.PDF",
+    "validation": {
+        "passed": true,
+        "items_total": 9659.6,
+        "calculated_total": 10818.75,
+        "total_difference": 0.25,
+        "warnings": [],
+        "model_used": "gemini-2.5-flash",
+        "pro_retry_enabled": false
+    }
+}

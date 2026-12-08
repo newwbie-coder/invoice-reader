@@ -1,0 +1,440 @@
+{
+    "document_type": "TAX_INVOICE",
+    "supplier_name": "TRUZO TOYS",
+    "supplier_gstin": "24AAFSOT5039L1ZL",
+    "invoice_no": "TT/622",
+    "invoice_date": "20/11/2025",
+    "invoice_total": 95678.0,
+    "tax_amount": 6095.26,
+    "extra_charges": 0,
+    "items": [
+        {
+            "name": "Spaddle Spring-Black (2059)",
+            "hsn": "95030020",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 833.81,
+            "amount": 1667.62
+        },
+        {
+            "name": "Spaddle Spring-Blue (2059)",
+            "hsn": "95030020",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 833.81,
+            "amount": 1667.62
+        },
+        {
+            "name": "Spaddle Spring-Pink (2059)",
+            "hsn": "95030020",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 833.81,
+            "amount": 1667.62
+        },
+        {
+            "name": "Spaddle Spring-Red (2059)",
+            "hsn": "95030020",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 833.81,
+            "amount": 1667.62
+        },
+        {
+            "name": "DRIFTZI-(3 Wheel)-Black (2149)",
+            "hsn": "95030020",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 870.24,
+            "amount": 1740.48
+        },
+        {
+            "name": "DRIFTZI-(3 Wheel)-Orange (2149)",
+            "hsn": "95030020",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 870.24,
+            "amount": 1740.48
+        },
+        {
+            "name": "DRIFTZI-(3 Wheel)-Purple (2149)",
+            "hsn": "95030020",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 870.24,
+            "amount": 1740.48
+        },
+        {
+            "name": "DRIFTZI-(3 Wheel)-Yellow (2149)",
+            "hsn": "95030020",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 870.24,
+            "amount": 1740.48
+        },
+        {
+            "name": "DRIFTZI-(2 Wheel)-Orange (2109)",
+            "hsn": "95030020",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 870.24,
+            "amount": 1740.48
+        },
+        {
+            "name": "DRIFTZI-(2 Wheel)-Pink (2149)",
+            "hsn": "95030020",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 870.24,
+            "amount": 1740.48
+        },
+        {
+            "name": "DRIFTZI-(2 Wheel)-Purple (2149)",
+            "hsn": "95030020",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 870.24,
+            "amount": 1740.48
+        },
+        {
+            "name": "DRIFTZI-(2 Wheel)-Yellow (2149)",
+            "hsn": "95030020",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 870.24,
+            "amount": 1740.48
+        },
+        {
+            "name": "Sk8ter - Pista (3369)",
+            "hsn": "95030020",
+            "qty": 1,
+            "unit": "Pcs",
+            "rate": 1364.05,
+            "amount": 1364.05
+        },
+        {
+            "name": "Sk8ter - Red (3369)",
+            "hsn": "95030020",
+            "qty": 1,
+            "unit": "Pcs",
+            "rate": 1364.05,
+            "amount": 1364.05
+        },
+        {
+            "name": "Sk8ter - Yellow (3369)",
+            "hsn": "95030020",
+            "qty": 1,
+            "unit": "Pcs",
+            "rate": 1364.05,
+            "amount": 1364.05
+        },
+        {
+            "name": "Mighty Mover-Black (3749)",
+            "hsn": "95030020",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 1517.86,
+            "amount": 3035.72
+        },
+        {
+            "name": "Mighty Mover-Blue (3749)",
+            "hsn": "95030020",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 1517.86,
+            "amount": 3035.72
+        },
+        {
+            "name": "Mighty Mover-Grey (3749)",
+            "hsn": "95030020",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 1517.86,
+            "amount": 3035.72
+        },
+        {
+            "name": "Tumble Tower (329)",
+            "hsn": "95030030",
+            "qty": 24,
+            "unit": "Pcs",
+            "rate": 131.14,
+            "amount": 3147.36
+        },
+        {
+            "name": "Mind Master (679)",
+            "hsn": "95030030",
+            "qty": 26,
+            "unit": "Pcs",
+            "rate": 275.24,
+            "amount": 7156.24
+        },
+        {
+            "name": "Edu Pillaw Vol-1 Pink (839)",
+            "hsn": "95030090",
+            "qty": 8,
+            "unit": "Pcs",
+            "rate": 340.0,
+            "amount": 2720.0
+        },
+        {
+            "name": "Minibook - Alphabet (2609)",
+            "hsn": "95030090",
+            "qty": 4,
+            "unit": "Pcs",
+            "rate": 76.9,
+            "amount": 307.6
+        },
+        {
+            "name": "Minibook - Animals (2609)",
+            "hsn": "95030090",
+            "qty": 4,
+            "unit": "Pcs",
+            "rate": 76.9,
+            "amount": 307.6
+        },
+        {
+            "name": "Minibook - Colors (2609)",
+            "hsn": "95030090",
+            "qty": 4,
+            "unit": "Pcs",
+            "rate": 76.9,
+            "amount": 307.6
+        },
+        {
+            "name": "Minibook - Fruits (2609)",
+            "hsn": "95030090",
+            "qty": 4,
+            "unit": "Pcs",
+            "rate": 76.9,
+            "amount": 307.6
+        },
+        {
+            "name": "Minibook - Shapes (2609)",
+            "hsn": "95030090",
+            "qty": 4,
+            "unit": "Pcs",
+            "rate": 76.9,
+            "amount": 307.6
+        },
+        {
+            "name": "Minibook - Vegetables (2609)",
+            "hsn": "95030090",
+            "qty": 4,
+            "unit": "Pcs",
+            "rate": 76.9,
+            "amount": 307.6
+        },
+        {
+            "name": "Minibook - Vehicles (2609)",
+            "hsn": "95030090",
+            "qty": 4,
+            "unit": "Pcs",
+            "rate": 76.9,
+            "amount": 307.6
+        },
+        {
+            "name": "Edu Card Shape + Colours (10 NOS) (2969)",
+            "hsn": "95030090",
+            "qty": 18,
+            "unit": "Pcs",
+            "rate": 125.48,
+            "amount": 2258.64
+        },
+        {
+            "name": "Siliteether Mobile - Grey (124)",
+            "hsn": "95030090",
+            "qty": 48,
+            "unit": "Pcs",
+            "rate": 50.19,
+            "amount": 2409.12
+        },
+        {
+            "name": "1010 - Buzz (164)",
+            "hsn": "95030030",
+            "qty": 20,
+            "unit": "Pcs",
+            "rate": 66.38,
+            "amount": 1327.6
+        },
+        {
+            "name": "Buzz Box (374)",
+            "hsn": "95030030",
+            "qty": 12,
+            "unit": "Pcs",
+            "rate": 151.38,
+            "amount": 1816.56
+        },
+        {
+            "name": "Kidzomo Chair - Blue (889)",
+            "hsn": "95030030",
+            "qty": 4,
+            "unit": "Pcs",
+            "rate": 360.24,
+            "amount": 1440.96
+        },
+        {
+            "name": "Kidzomo Chair - Pink (889)",
+            "hsn": "95030030",
+            "qty": 4,
+            "unit": "Pcs",
+            "rate": 360.24,
+            "amount": 1440.96
+        },
+        {
+            "name": "Streetzo - Blue (2499)",
+            "hsn": "95030030",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 953.39,
+            "amount": 1906.78
+        },
+        {
+            "name": "Streetzo - Green (2499)",
+            "hsn": "95030030",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 953.39,
+            "amount": 1906.78
+        },
+        {
+            "name": "Streetzo - Red (2499)",
+            "hsn": "95030030",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 953.39,
+            "amount": 1906.78
+        },
+        {
+            "name": "Joybot Horse - Blue (2199)",
+            "hsn": "95030030",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 838.98,
+            "amount": 1677.96
+        },
+        {
+            "name": "Joybot Horse - Orange (2199)",
+            "hsn": "95030030",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 838.98,
+            "amount": 1677.96
+        },
+        {
+            "name": "Joybot Astro - Blue (2199)",
+            "hsn": "95030030",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 838.98,
+            "amount": 1677.96
+        },
+        {
+            "name": "Joybot Astro - Pink (2199)",
+            "hsn": "95030030",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 838.98,
+            "amount": 1677.96
+        },
+        {
+            "name": "Poptube Lion (139)",
+            "hsn": "95030030",
+            "qty": 20,
+            "unit": "Pcs",
+            "rate": 56.67,
+            "amount": 1133.4
+        },
+        {
+            "name": "Poptube Elephant (139)",
+            "hsn": "95030030",
+            "qty": 20,
+            "unit": "Pcs",
+            "rate": 56.67,
+            "amount": 1133.4
+        },
+        {
+            "name": "Poptube Robot (139)",
+            "hsn": "95030030",
+            "qty": 20,
+            "unit": "Pcs",
+            "rate": 56.67,
+            "amount": 1133.4
+        },
+        {
+            "name": "Poptube Dino (139)",
+            "hsn": "95030030",
+            "qty": 20,
+            "unit": "Pcs",
+            "rate": 56.67,
+            "amount": 1133.4
+        },
+        {
+            "name": "Poptube Dino Ears (139)",
+            "hsn": "95030030",
+            "qty": 20,
+            "unit": "Pcs",
+            "rate": 56.67,
+            "amount": 1133.4
+        },
+        {
+            "name": "IBEX - Black (2249)",
+            "hsn": "95030020",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 910.71,
+            "amount": 1821.42
+        },
+        {
+            "name": "IBEX - Blue (2249)",
+            "hsn": "95030020",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 910.71,
+            "amount": 1821.42
+        },
+        {
+            "name": "IBEX - Pink (2249)",
+            "hsn": "95030020",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 910.71,
+            "amount": 1821.42
+        },
+        {
+            "name": "IBEX - Red (2249)",
+            "hsn": "95030020",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 910.71,
+            "amount": 1821.42
+        },
+        {
+            "name": "IBEX Handle-Pink (2799)",
+            "hsn": "95030020",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 1133.33,
+            "amount": 2266.66
+        },
+        {
+            "name": "IBEX Handle-Black (2799)",
+            "hsn": "95030020",
+            "qty": 2,
+            "unit": "Pcs",
+            "rate": 1133.33,
+            "amount": 2266.66
+        }
+    ],
+    "source_pdf": "SalesBill_TT_622.pdf",
+    "validation": {
+        "passed": true,
+        "items_total": 89582.45,
+        "calculated_total": 95677.71,
+        "total_difference": 0.29,
+        "warnings": [],
+        "pro_retry_enabled": false,
+        "model_used": "gemini-2.5-flash",
+        "ocr_provider": "gemini_studio",
+        "item_count": 52
+    }
+}

@@ -1,0 +1,305 @@
+{
+    "document_type": "SALES_ORDER",
+    "supplier_name": "PRIME TOYS INDIA PRIVATE LIMITED",
+    "supplier_gstin": "33AAHCP3496R1ZM",
+    "invoice_no": "14978",
+    "invoice_date": "12/05/2026",
+    "invoice_total": 64899.0,
+    "tax_amount": 7571.1,
+    "extra_charges": 0,
+    "items": [
+        {
+            "name": "FOOD FEEDER SQUEEZER 30ML IE007 MIXING",
+            "hsn": "392410",
+            "qty": 6.0,
+            "unit": "Pcs",
+            "rate": 228.0,
+            "amount": 1368.0
+        },
+        {
+            "name": "SILICONE BOTTLE BRUSH IE314 MIXING",
+            "hsn": "392690",
+            "qty": 6.0,
+            "unit": "Pcs",
+            "rate": 199.0,
+            "amount": 1194.0
+        },
+        {
+            "name": "Dinosaur silicone teether IE430 MIXING",
+            "hsn": "392690",
+            "qty": 6.0,
+            "unit": "Pcs",
+            "rate": 228.0,
+            "amount": 1368.0
+        },
+        {
+            "name": "TOOTH BRUSH IE525 MIXING",
+            "hsn": "392690",
+            "qty": 2.5,
+            "unit": "Pcs",
+            "rate": 753.6,
+            "amount": 1884.0
+        },
+        {
+            "name": "SILICONE SQUEEZE FEEDER IE527 MIXING",
+            "hsn": "392410",
+            "qty": 10.0,
+            "unit": "Pcs",
+            "rate": 188.4,
+            "amount": 1884.0
+        },
+        {
+            "name": "Nail cutter with massage IE316 MIXING",
+            "hsn": "392690",
+            "qty": 5.0,
+            "unit": "Pcs",
+            "rate": 136.8,
+            "amount": 684.0
+        },
+        {
+            "name": "MEDICINE FEEDER SET IE305 MIXING",
+            "hsn": "392690",
+            "qty": 3.0,
+            "unit": "Pcs",
+            "rate": 142.0,
+            "amount": 426.0
+        },
+        {
+            "name": "NASAL ASPIRATOR IE304 MIXING",
+            "hsn": "392490",
+            "qty": 3.0,
+            "unit": "Pcs",
+            "rate": 266.67,
+            "amount": 800.0
+        },
+        {
+            "name": "MUSLIN NIPPER S/SET MIXING",
+            "hsn": "581100",
+            "qty": 3.0,
+            "unit": "Pcs",
+            "rate": 355.0,
+            "amount": 1065.0
+        },
+        {
+            "name": "SOFT NET BED 600S MIXING",
+            "hsn": "581100",
+            "qty": 3.0,
+            "unit": "Pcs",
+            "rate": 355.0,
+            "amount": 1065.0
+        },
+        {
+            "name": "BABY WALKER BEBBWS MIXING",
+            "hsn": "940370",
+            "qty": 4.0,
+            "unit": "Pcs",
+            "rate": 700.0,
+            "amount": 2800.0
+        },
+        {
+            "name": "WALKER ZEBRAX MIXING",
+            "hsn": "940370",
+            "qty": 4.0,
+            "unit": "Pcs",
+            "rate": 700.0,
+            "amount": 2800.0
+        },
+        {
+            "name": "MAGIC CAR MC117 BASIC LIGHT BLUE",
+            "hsn": "950300",
+            "qty": 1.0,
+            "unit": "Pcs",
+            "rate": 950.0,
+            "amount": 950.0
+        },
+        {
+            "name": "MAGIC CAR MC117 BASIC RED",
+            "hsn": "950300",
+            "qty": 1.0,
+            "unit": "Pcs",
+            "rate": 950.0,
+            "amount": 950.0
+        },
+        {
+            "name": "STUNTING CAR HSI MAX MIXING",
+            "hsn": "950300",
+            "qty": 2.0,
+            "unit": "Pcs",
+            "rate": 900.0,
+            "amount": 1800.0
+        },
+        {
+            "name": "RUNNER T-2121 BASIC BLACK",
+            "hsn": "950300",
+            "qty": 1.0,
+            "unit": "Pcs",
+            "rate": 950.0,
+            "amount": 950.0
+        },
+        {
+            "name": "NEO KICK SCOOTER/F12 NO:108 BLUE/YELLOW",
+            "hsn": "950300",
+            "qty": 1.0,
+            "unit": "Pcs",
+            "rate": 690.0,
+            "amount": 690.0
+        },
+        {
+            "name": "NEO KICK SCOOTER/F12 NO-55 PURPLE",
+            "hsn": "950300",
+            "qty": 1.0,
+            "unit": "Pcs",
+            "rate": 690.0,
+            "amount": 690.0
+        },
+        {
+            "name": "NEO KICK SCOOTER/F12 NO-57 PINK",
+            "hsn": "950300",
+            "qty": 1.0,
+            "unit": "Pcs",
+            "rate": 690.0,
+            "amount": 690.0
+        },
+        {
+            "name": "NEO KICK SCOOTER/F12 NO-59 GREEN",
+            "hsn": "950300",
+            "qty": 1.0,
+            "unit": "Pcs",
+            "rate": 690.0,
+            "amount": 690.0
+        },
+        {
+            "name": "SPIN TUB IB809-G MIXING",
+            "hsn": "392210",
+            "qty": 1.0,
+            "unit": "Pcs",
+            "rate": 800.0,
+            "amount": 800.0
+        },
+        {
+            "name": "PINTO RIDEON PSS712 MIXING",
+            "hsn": "950300",
+            "qty": 1.0,
+            "unit": "Pcs",
+            "rate": 1254.0,
+            "amount": 1254.0
+        },
+        {
+            "name": "GIRAFFE RIDER PSS713 MIXING",
+            "hsn": "950300",
+            "qty": 1.0,
+            "unit": "Pcs",
+            "rate": 1140.0,
+            "amount": 1140.0
+        },
+        {
+            "name": "HALF CHAIR HC032 PINK",
+            "hsn": "950300",
+            "qty": 1.0,
+            "unit": "Pcs",
+            "rate": 2500.0,
+            "amount": 2500.0
+        },
+        {
+            "name": "HIGH CHAIR HC030 BLUE",
+            "hsn": "950300",
+            "qty": 1.0,
+            "unit": "Pcs",
+            "rate": 1325.0,
+            "amount": 1325.0
+        },
+        {
+            "name": "TRICYCLE BB109 (R) BLUE MIXING",
+            "hsn": "950300",
+            "qty": 1.0,
+            "unit": "Pcs",
+            "rate": 2900.0,
+            "amount": 2900.0
+        },
+        {
+            "name": "JEEP MJ111 BASIC CYAN BLUE",
+            "hsn": "950300",
+            "qty": 1.0,
+            "unit": "Pcs",
+            "rate": 2750.0,
+            "amount": 2750.0
+        },
+        {
+            "name": "JEEP MJ122 - BASIC 4X4 RED",
+            "hsn": "950300",
+            "qty": 1.0,
+            "unit": "Pcs",
+            "rate": 2750.0,
+            "amount": 2750.0
+        },
+        {
+            "name": "JEEP MJ135D BASIC 4X4 RED",
+            "hsn": "950300",
+            "qty": 1.0,
+            "unit": "Pcs",
+            "rate": 2750.0,
+            "amount": 2750.0
+        },
+        {
+            "name": "JEEP MJ155N BASIC 4X4 BLUE",
+            "hsn": "950300",
+            "qty": 1.0,
+            "unit": "Pcs",
+            "rate": 2750.0,
+            "amount": 2750.0
+        },
+        {
+            "name": "JEEP MJ199P BASIC BLACK",
+            "hsn": "950300",
+            "qty": 1.0,
+            "unit": "Pcs",
+            "rate": 2200.0,
+            "amount": 2200.0
+        },
+        {
+            "name": "JEEP M019P BASIC RED",
+            "hsn": "950300",
+            "qty": 1.0,
+            "unit": "Pcs",
+            "rate": 3200.0,
+            "amount": 3200.0
+        },
+        {
+            "name": "JEEP MJ117P BASIC 4X4 BLACK",
+            "hsn": "950300",
+            "qty": 1.0,
+            "unit": "Pcs",
+            "rate": 3000.0,
+            "amount": 3000.0
+        },
+        {
+            "name": "BIKE MB167 BASIC BLUE",
+            "hsn": "950300",
+            "qty": 1.0,
+            "unit": "Pcs",
+            "rate": 1300.0,
+            "amount": 1300.0
+        },
+        {
+            "name": "BIKE MB166 BASIC MILITARY GREEN",
+            "hsn": "950300",
+            "qty": 1.0,
+            "unit": "Pcs",
+            "rate": 4500.0,
+            "amount": 4500.0
+        }
+    ],
+    "source_pdf": "SO 14978 - BUNTY TOYS MADURAI.pdf",
+    "validation": {
+        "passed": false,
+        "items_total": 59867.0,
+        "calculated_total": 67438.1,
+        "total_difference": -2539.1,
+        "warnings": [
+            "Invoice total mismatch: difference ₹-2,539.10 (invoice ₹64,899.00 vs calculated ₹67,438.10)",
+            "Line 8 (NASAL ASPIRATOR IE304 MIXING): qty×rate ≠ amount (3.0×266.67=800.01, amount=800.00)"
+        ],
+        "model_used": "gemini-2.5-flash",
+        "pro_retry_enabled": false
+    }
+}

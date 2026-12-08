@@ -1,0 +1,68 @@
+{
+    "document_type": "TAX_INVOICE",
+    "supplier_name": "DANG TRADING CO.PVT.LTD",
+    "supplier_gstin": "07AAACD4659H1ZM",
+    "invoice_no": "DTCPL/25-26/7221",
+    "invoice_date": "24-Jan-26",
+    "invoice_total": 92554.0,
+    "tax_amount": 7707.74,
+    "extra_charges": 699.0,
+    "items": [
+        {
+            "name": "Toy Car B/o- Mt 507",
+            "hsn": "95030030",
+            "qty": 36,
+            "unit": "Pcs",
+            "rate": 381.36,
+            "amount": 13728.96
+        },
+        {
+            "name": "Sticky Toys Card",
+            "hsn": "95030030",
+            "qty": 300,
+            "unit": "Pac",
+            "rate": 52.58,
+            "amount": 15774.0
+        },
+        {
+            "name": "35mm Jnr",
+            "hsn": "95030030",
+            "qty": 24,
+            "unit": "Pcs",
+            "rate": 295.64,
+            "amount": 7095.36
+        },
+        {
+            "name": "Toy Car B/o-Mt-2101",
+            "hsn": "95030030",
+            "qty": 60,
+            "unit": "Pcs",
+            "rate": 211.86,
+            "amount": 12711.6
+        },
+        {
+            "name": "2125 Speed Car",
+            "hsn": "95030030",
+            "qty": 300,
+            "unit": "Pcs",
+            "rate": 52.88,
+            "amount": 15714.0
+        },
+        {
+            "name": "6505 BALL",
+            "hsn": "95030030",
+            "qty": 192,
+            "unit": "Pcs",
+            "rate": 39.05,
+            "amount": 7500.0
+        },
+        {
+            "name": "22 MM BALL",
+            "hsn": "95030030",
+            "qty": 160,
+            "unit": "Pcs",
+            "rate": 74.29,
+            "amount": 11886.4
+        }
+    ]
+}

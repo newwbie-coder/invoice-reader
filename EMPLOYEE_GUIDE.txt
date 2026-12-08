@@ -1,0 +1,86 @@
+================================================================================
+  BUNTY TOYS - INVOICE REVIEW (V1)
+  Daily steps for purchase entry
+================================================================================
+
+HOW TO OPEN THE APP
+-------------------
+1. Double-click:  START_INVOICE_REVIEW.bat
+   (or desktop shortcut "Invoice Review" after CREATE_DESKTOP_SHORTCUT.bat)
+
+First time on a new PC only:
+   Run INSTALL_ONCE.bat once, then ask admin for .env file with API key.
+
+
+DAILY WORKFLOW
+--------------
+1. Open Invoice
+   - Choose the supplier PDF or image (JPG, PNG, etc.)
+   - Wait until OCR finishes (header shows status; may retry if API is busy)
+
+2. Check header
+   - Supplier Ledger: type exact Tally supplier name
+   - Godown: pick or type exact Tally godown name
+   - Difference: should be green or yellow before export
+     Red = fix rows or use Remake with Pro
+
+3. Fix the grid (compare with PDF on the right)
+   - Status column:
+       checkmark = row OK
+       warning   = fix qty, rate, amount, unit, or HSN
+       X         = missing or zero values
+   - Edit any wrong cell directly
+   - Search box filters item names
+
+4. Export to Tally (TWO STEPS - order matters)
+   Step A: Export Stock Items  -> import in Tally (new items only)
+   Step B: Export Purchase     -> import in Tally (purchase voucher)
+
+5. Save JSON (optional)
+   - Saves your edits next to the PDF as .json file
+
+
+BUTTONS QUICK REFERENCE
+-----------------------
+Open Invoice      Scan a new PDF
+Remake OCR        Re-scan with Flash (quick retry)
+Remake with Pro   Re-scan with Pro (better for long / hard invoices)
+Load JSON         Open a saved .json without re-scanning
+Reload            Refresh from saved .json file
+Save JSON         Save grid edits
+Export Stock Items   Tally step 1
+Export Purchase      Tally tally step 2
+
+
+IF OCR FAILS
+------------
+- "API busy (503)": wait 1-2 minutes, click Retry or Remake OCR
+- Best time: morning (before 10 AM) if errors keep happening
+- Broken JSON message: click Retry (app auto-fixes most cases)
+
+
+BEFORE EXPORT CHECKLIST
+-----------------------
+[ ] Every row shows checkmark (or you knowingly accept warnings)
+[ ] Supplier Ledger name matches Tally exactly
+[ ] Godown matches Tally exactly
+[ ] Difference is acceptable (green preferred)
+[ ] Stock groups (CARS, DOLLS, TOYS, etc.) already exist in Tally
+
+
+FILES & FOLDERS
+---------------
+input_pdfs\     Put sample templates / exports here (optional)
+*.json          Saved OCR next to each PDF name
+*_purchase.xlsx Exported purchase file
+*_stock.xlsx    Exported stock items file (if generated)
+
+
+NEED HELP?
+----------
+Contact admin for:
+- API key / .env setup
+- New stock groups in Tally
+- App not opening (run INSTALL_ONCE.bat)
+
+================================================================================

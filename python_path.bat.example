@@ -1,0 +1,11 @@
+@echo off
+REM Copy this file to:  python_path.bat
+REM Then edit PYTHON_EXE to match Python on this PC.
+REM
+REM How to find Python on employee PC:
+REM   1. Open File Explorer
+REM   2. Go to: C:\Users\<name>\AppData\Local\Programs\Python\
+REM   3. Open the Python3xx folder and copy full path to python.exe
+REM
+REM Example:
+set "PYTHON_EXE=C:\Users\Employee\AppData\Local\Programs\Python\Python314\python.exe"

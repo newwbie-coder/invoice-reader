@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.py[cod]
+.env
+~$*.xlsx
+~$*.xls
+raw_response.txt
+page_*.png
+ocr_image.*
+.cursor/

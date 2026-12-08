@@ -1,0 +1,32 @@
+{
+    "document_type": "TAX_INVOICE",
+    "supplier_name": "GLOBAL AGENCY",
+    "supplier_gstin": "34AIKPB0839J1ZE",
+    "invoice_no": "INV-1473",
+    "invoice_date": "27/01/2026",
+    "invoice_total": 16065.0,
+    "tax_amount": 765.0,
+    "extra_charges": 0,
+    "items": [
+        {
+            "name": "SA 801 SOFT BLOCKS 56 PIECES",
+            "hsn": "95030030",
+            "qty": 36.0,
+            "unit": "Pcs",
+            "rate": 425.0,
+            "amount": 15300.0
+        }
+    ],
+    "source_pdf": "INV-1473 (3).pdf",
+    "validation": {
+        "passed": true,
+        "items_total": 15300.0,
+        "calculated_total": 16065.0,
+        "total_difference": 0.0,
+        "warnings": [],
+        "pro_retry_enabled": false,
+        "model_used": "gemini-2.5-flash",
+        "ocr_provider": "gemini_studio",
+        "item_count": 1
+    }
+}

@@ -1,0 +1,61 @@
+{
+    "document_type": "DISPATCH_BILL",
+    "supplier_name": "M K Toys Madurai (BUNTY)",
+    "supplier_gstin": "",
+    "invoice_no": "",
+    "invoice_date": "13-05-2026",
+    "invoice_total": 38448,
+    "tax_amount": 0,
+    "extra_charges": 0,
+    "items": [
+        {
+            "name": "174",
+            "hsn": "",
+            "qty": 400,
+            "unit": "Pcs",
+            "rate": 45,
+            "amount": 18000
+        },
+        {
+            "name": "2663B",
+            "hsn": "",
+            "qty": 144,
+            "unit": "Pcs",
+            "rate": 38,
+            "amount": 5472
+        },
+        {
+            "name": "555AB",
+            "hsn": "",
+            "qty": 144,
+            "unit": "Pcs",
+            "rate": 48,
+            "amount": 6912
+        },
+        {
+            "name": "2034",
+            "hsn": "",
+            "qty": 288,
+            "unit": "Pcs",
+            "rate": 28,
+            "amount": 8064
+        }
+    ],
+    "source_pdf": "WhatsApp Image 2026-06-02 at 11.15.55 PM.jpeg",
+    "validation": {
+        "passed": false,
+        "items_total": 38448.0,
+        "calculated_total": 38448.0,
+        "total_difference": 0.0,
+        "warnings": [
+            "Line 1 (174): missing HSN",
+            "Line 2 (2663B): missing HSN",
+            "Line 3 (555AB): missing HSN",
+            "Line 4 (2034): missing HSN"
+        ],
+        "pro_retry_enabled": false,
+        "model_used": "gemini-2.5-flash",
+        "ocr_provider": "gemini_studio",
+        "item_count": 4
+    }
+}

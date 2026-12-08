@@ -1,0 +1,102 @@
+{
+    "document_type": "TAX_INVOICE",
+    "supplier_name": "GLOBAL AGENCY",
+    "supplier_gstin": "34AIKPB0839J1ZE",
+    "invoice_no": "INV-1459",
+    "invoice_date": "31/12/2025",
+    "invoice_total": 16491.07,
+    "tax_amount": 785.29,
+    "extra_charges": 0,
+    "items": [
+        {
+            "name": "SINGLE PACK BIG SIZE ACTION FIGURE GT SAI SUDHARSHAN -1 SHUBHAM GILL -1",
+            "hsn": "95030010",
+            "qty": 2.0,
+            "unit": "Pcs",
+            "rate": 398.43,
+            "amount": 796.86
+        },
+        {
+            "name": "SINGLE PACK BIG SIZE ACTION FIGURE KKR VARUN CHAKRAVATHY - 2",
+            "hsn": "95030010",
+            "qty": 2.0,
+            "unit": "Pcs",
+            "rate": 398.43,
+            "amount": 796.86
+        },
+        {
+            "name": "SINGLE PACK BIG SIZE ACTION FIGURE MI",
+            "hsn": "95030010",
+            "qty": 8.0,
+            "unit": "Pcs",
+            "rate": 398.43,
+            "amount": 3187.44
+        },
+        {
+            "name": "SINGLE PACK BIG SIZE ACTION FIGURE RR",
+            "hsn": "95030010",
+            "qty": 2.0,
+            "unit": "Pcs",
+            "rate": 398.43,
+            "amount": 796.86
+        },
+        {
+            "name": "MULTIPACK OF GT MINIATURE",
+            "hsn": "95030010",
+            "qty": 4.0,
+            "unit": "Pcs",
+            "rate": 369.93,
+            "amount": 1479.72
+        },
+        {
+            "name": "MULTIPACK OF KKR MINIATURE",
+            "hsn": "95030010",
+            "qty": 4.0,
+            "unit": "Pcs",
+            "rate": 369.93,
+            "amount": 1479.72
+        },
+        {
+            "name": "MULTIPACK OF MI MINITATURE",
+            "hsn": "95030010",
+            "qty": 4.0,
+            "unit": "Pcs",
+            "rate": 426.93,
+            "amount": 1707.72
+        },
+        {
+            "name": "MULTIPACK OF RR MINITATURE",
+            "hsn": "95030010",
+            "qty": 8.0,
+            "unit": "Pcs",
+            "rate": 426.93,
+            "amount": 3415.44
+        },
+        {
+            "name": "SINGLE PACK OF MI MINIATURE",
+            "hsn": "95030010",
+            "qty": 9.0,
+            "unit": "Pcs",
+            "rate": 170.43,
+            "amount": 1533.87
+        },
+        {
+            "name": "SINGLE PACK OF RR MINITATURE",
+            "hsn": "95030010",
+            "qty": 3.0,
+            "unit": "Pcs",
+            "rate": 170.43,
+            "amount": 511.29
+        }
+    ],
+    "source_pdf": "INV-1459.pdf",
+    "validation": {
+        "passed": true,
+        "items_total": 15705.78,
+        "calculated_total": 16491.07,
+        "total_difference": 0.0,
+        "warnings": [],
+        "model_used": "gemini-2.5-flash",
+        "pro_retry_enabled": false
+    }
+}

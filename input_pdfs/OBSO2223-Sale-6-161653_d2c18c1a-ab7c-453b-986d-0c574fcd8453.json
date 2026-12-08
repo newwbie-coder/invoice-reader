@@ -1,0 +1,97 @@
+{
+    "document_type": "SALES_ORDER",
+    "supplier_name": "BUNTY TOYS MDU (9)",
+    "supplier_gstin": "",
+    "invoice_no": "6",
+    "invoice_date": "20/05/2026",
+    "invoice_total": 158970.0,
+    "tax_amount": 0,
+    "extra_charges": 480.0,
+    "items": [
+        {
+            "name": "168H-61 DRIFT CAR",
+            "hsn": "",
+            "qty": 48,
+            "unit": "Pcs",
+            "rate": 830.0,
+            "amount": 39840.0
+        },
+        {
+            "name": "H156 TT BAT",
+            "hsn": "",
+            "qty": 50,
+            "unit": "Pcs",
+            "rate": 120.0,
+            "amount": 6000.0
+        },
+        {
+            "name": "H239 WOODEN TOYS",
+            "hsn": "",
+            "qty": 750,
+            "unit": "Pcs",
+            "rate": 23.0,
+            "amount": 17250.0
+        },
+        {
+            "name": "H240 WOODEN TOYS",
+            "hsn": "",
+            "qty": 300,
+            "unit": "Pcs",
+            "rate": 35.0,
+            "amount": 10500.0
+        },
+        {
+            "name": "399 CRUISE SHIP 12PCS",
+            "hsn": "",
+            "qty": 48,
+            "unit": "Pcs",
+            "rate": 320.0,
+            "amount": 15360.0
+        },
+        {
+            "name": "399 MILITARY 12PCS",
+            "hsn": "",
+            "qty": 48,
+            "unit": "Pcs",
+            "rate": 320.0,
+            "amount": 15360.0
+        },
+        {
+            "name": "H26 DOLL",
+            "hsn": "",
+            "qty": 144,
+            "unit": "Pcs",
+            "rate": 195.0,
+            "amount": 28080.0
+        },
+        {
+            "name": "H35 DOLL",
+            "hsn": "",
+            "qty": 180,
+            "unit": "Pcs",
+            "rate": 145.0,
+            "amount": 26100.0
+        }
+    ],
+    "source_pdf": "OBSO2223-Sale-6-161653_d2c18c1a-ab7c-453b-986d-0c574fcd8453.pdf",
+    "validation": {
+        "passed": false,
+        "items_total": 158490.0,
+        "calculated_total": 158970.0,
+        "total_difference": 0.0,
+        "warnings": [
+            "Line 1 (168H-61 DRIFT CAR): missing HSN",
+            "Line 2 (H156 TT BAT): missing HSN",
+            "Line 3 (H239 WOODEN TOYS): missing HSN",
+            "Line 4 (H240 WOODEN TOYS): missing HSN",
+            "Line 5 (399 CRUISE SHIP 12PCS): missing HSN",
+            "Line 6 (399 MILITARY 12PCS): missing HSN",
+            "Line 7 (H26 DOLL): missing HSN",
+            "Line 8 (H35 DOLL): missing HSN"
+        ],
+        "pro_retry_enabled": false,
+        "model_used": "gemini-2.5-flash",
+        "ocr_provider": "gemini_studio",
+        "item_count": 8
+    }
+}
